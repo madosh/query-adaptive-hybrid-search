@@ -3,7 +3,7 @@ from setuptools import setup, find_packages
 setup(
     name="query-adaptive-hybrid-search",
     version="0.1.0",
-    description="Adaptive hybrid retrieval with per-query BM25+dense fusion via QDAP (Posokhov et al., 2026)",
+    description="Unofficial implementation of Query-Adaptive Hybrid Search (Posokhov et al., 2026)",
     long_description=open("README.md", encoding="utf-8").read(),
     long_description_content_type="text/markdown",
     url="https://doi.org/10.3390/make8040091",
