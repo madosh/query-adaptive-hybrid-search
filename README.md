@@ -1,21 +1,24 @@
 <div align="center">
 
-# Query-Adaptive Hybrid Search
+# Query-Adaptive Hybrid Search — unofficial implementation
 
 **Dynamically balancing sparse and dense retrieval on a per-query basis**
 
-[![Paper](https://img.shields.io/badge/Paper-DOI%2010.3390%2Fmake8040091-blue)](https://doi.org/10.3390/make8040091)
-[![Venue](https://img.shields.io/badge/Venue-MAKE%202026-green)](https://doi.org/10.3390/make8040091)
+[![Unofficial implementation of](https://img.shields.io/badge/Unofficial%20implementation%20of-Posokhov%20et%20al.%202026-blue)](https://doi.org/10.3390/make8040091)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-yellow)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-red)](https://pytorch.org)
 [![License](https://img.shields.io/badge/License-Research-lightgrey)](#license)
 
 <br>
 
-*Implementation of "Query-Adaptive Hybrid Search" (Posokhov et al., 2026)*
+*Unofficial implementation of "Query-Adaptive Hybrid Search" (Posokhov et al., 2026),*
 *Machine Learning and Knowledge Extraction*
 
 </div>
+
+> **Authorship note.** The method, the QDAP module, Antagonist Negative Sampling and the paper's
+> reported results belong to the original authors. I am not an author of the paper and not
+> affiliated with them. This is an unofficial implementation, written to study the method.
 
 ---
 
@@ -463,7 +466,8 @@ mindmap
 
 ## License
 
-This implementation is for **research purposes only**. Please cite the original paper if you use this code in your work.
+This implementation is for **research and study purposes only**. The method is the work of the
+original authors: cite the original paper, not this repository, if you build on the method.
 
 ---
 
